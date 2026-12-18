@@ -45,18 +45,8 @@ The Express + TypeScript backend foundation currently includes:
 Expense-Splitter/
 ├── server/
 │   ├── src/
-│   │   ├── config/
-│   │   ├── middleware/
-│   │   ├── modules/
-│   │   │   ├── auth/
-│   │   │   ├── expenses/
-│   │   │   ├── groups/
-│   │   │   ├── settlements/
-│   │   │   └── users/
 │   │   ├── routes/
 │   │   │   └── health.routes.ts
-│   │   ├── types/
-│   │   ├── utils/
 │   │   ├── app.ts
 │   │   └── index.ts
 │   ├── .env.example
